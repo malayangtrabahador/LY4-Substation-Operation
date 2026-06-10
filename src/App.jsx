@@ -988,7 +988,11 @@ export default function App() {
         boxShadow: "0 2px 12px rgba(0,0,0,0.3)",
       }}>
         <div style={{ display:"flex", alignItems:"center", gap:10, marginBottom:8 }}>
-          <span style={{ fontSize:30 }}>⚡</span>
+          <img
+            src="./logo.png"
+            alt="LEYECO IV"
+            style={{ width:44, height:44, objectFit:"contain", borderRadius:6, flexShrink:0 }}
+          />
           <div>
             <div style={{ fontWeight:800, fontSize:16, letterSpacing:"0.02em" }}>LEYECO IV</div>
             <div style={{ fontSize:10, opacity:0.75, letterSpacing:"0.08em" }}>
